@@ -6,6 +6,7 @@
 
 **Ruang curhat anonim untuk remaja, dengan pendamping sebaya dan linimasa Retra.**
 
+[![Unduh APK Android](https://img.shields.io/badge/Unduh_APK-Android-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/raffsyahputra3-sys/retra/releases/download/v1.0.0/RemajaBercerita.apk)
 [![Buka aplikasi](https://img.shields.io/badge/Buka_aplikasi-remajabercerita.site-015ada?style=for-the-badge)](https://remajabercerita.site)
 ![PWA](https://img.shields.io/badge/Aplikasi-PWA-5a0fc8?style=for-the-badge)
 ![Gratis](https://img.shields.io/badge/Gratis-100%25-1f8a5b?style=for-the-badge)
@@ -45,9 +46,14 @@ tanpa email dan tanpa nomor HP, lalu ceritakan apa pun yang sedang kamu bawa.
 
 ---
 
-## Pasang aplikasinya (gratis, tanpa toko aplikasi)
+## Pasang aplikasinya (gratis)
 
-Remaja Bercerita adalah **aplikasi web progresif (PWA)**: ringan, cepat, dan bisa dipasang langsung dari browser.
+**Android: unduh APK** 👉 **[RemajaBercerita.apk](https://github.com/raffsyahputra3-sys/retra/releases/download/v1.0.0/RemajaBercerita.apk)** (2,6 MB)
+1. Buka file APK yang terunduh.
+2. Jika diminta, izinkan **Instal dari sumber ini** (wajar untuk aplikasi di luar Play Store).
+3. Ketuk **Instal**. Aplikasi selalu berisi versi terbaru tanpa perlu diperbarui manual.
+
+Remaja Bercerita juga bisa dipasang tanpa APK sebagai **aplikasi web progresif (PWA)** langsung dari browser:
 
 **Android (Chrome)**
 1. Buka **[remajabercerita.site](https://remajabercerita.site)**.
