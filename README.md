@@ -15,6 +15,18 @@
 
 ---
 
+## 🎬 Kamu tidak sendirian
+
+<div align="center">
+
+<a href="https://github.com/raffsyahputra3-sys/retra/releases/download/v1.1.0/RemajaBercerita-promo-16x9.mp4"><img src="promo.gif" alt="Video promosi Remaja Bercerita: lampu sorot menemukan kartu Konsultasi, lalu logo Retra" width="100%"></a>
+
+**Tonton dengan suara:** [16:9 (YouTube/laptop)](https://github.com/raffsyahputra3-sys/retra/releases/download/v1.1.0/RemajaBercerita-promo-16x9.mp4) · [9:16 (Reels/Story/TikTok)](https://github.com/raffsyahputra3-sys/retra/releases/download/v1.1.0/RemajaBercerita-promo-9x16.mp4)
+
+</div>
+
+---
+
 ## Kenapa Remaja Bercerita?
 
 Banyak remaja memendam masalahnya sendiri: tekanan sekolah, pertemanan, keluarga, sampai pertanyaan
